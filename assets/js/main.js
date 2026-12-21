@@ -23,6 +23,4 @@
   }
 })();
 
-// CHATBOT EMBED
-// After you publish the bot in your console, add its embed code here
-// (or paste the console's <script> snippet before </body> on each page).
+// The chatbot embed code lives in _partials/footer.html (run build.ps1 after editing it).
