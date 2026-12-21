@@ -1,6 +1,6 @@
-# Demo Bank website
+# Vasudha Bank website
 
-A static website for **Demo Bank**, a fictional Indian bank. It is the knowledge source for a Level 1 banking chatbot: host the site, add its URL to the bot console's Knowledge Hub (URL scraper), then embed the bot on the site.
+A static website for **Vasudha Bank**, a sample Indian bank (not RBI-licensed). It is the knowledge source for a Level 1 banking chatbot: host the site, add its URL to the bot console's Knowledge Hub (URL scraper), then embed the bot on the site.
 
 Plain HTML and CSS. No framework, no build tools, no server. All content and links are in the HTML, so scrapers can read every page without running JavaScript.
 
@@ -42,7 +42,7 @@ Double-click `index.html` to open it in a browser.
 
 **Netlify Drop (fastest, no account setup needed to try):**
 1. Go to https://app.netlify.com/drop
-2. Drag the `demo-bank-website` folder onto the page.
+2. Drag this folder onto the page.
 3. You get a public URL like `https://something.netlify.app`. Sign in to keep it permanently and rename it.
 
 **GitHub Pages:**
@@ -62,6 +62,6 @@ Double-click `index.html` to open it in a browser.
 
 When you publish the bot, the console gives you an embed snippet (usually a `<script>` tag). Add it to `_partials/footer.html` just before or after the `main.js` script line, and run `build.ps1`. The bot then appears on every page.
 
-## Disclaimer
+## Notes on content
 
-Demo Bank is fictional. All rates, charges, names, addresses, phone numbers (`1800-000-0000`, `+91 00000 00000`, etc.) and email addresses (`*.example`) are made up. The real public references are 1930, cybercrime.gov.in, cms.rbi.org.in, 14448, udgam.rbi.org.in and sancharsaathi.gov.in. They appear in fraud and complaint answers so users get correct guidance.
+Vasudha Bank is not a real, licensed bank. Its rates, charges, names, addresses, phone numbers (`1800-000-0000`, `+91 00000 00000`, etc.) and `@vasudhabank.in` email addresses are samples. The real public references are 1930, cybercrime.gov.in, cms.rbi.org.in, 14448, udgam.rbi.org.in and sancharsaathi.gov.in. They appear in fraud and complaint answers so users get correct guidance. The footer and Terms of Use carry a one-line notice that this is a showcase site.

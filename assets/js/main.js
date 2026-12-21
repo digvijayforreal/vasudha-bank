@@ -1,4 +1,4 @@
-// Demo Bank - small site script.
+// Vasudha Bank - small site script.
 // Page content and navigation links are plain HTML so the bot console's
 // URL scraper can read everything without running JavaScript.
 
